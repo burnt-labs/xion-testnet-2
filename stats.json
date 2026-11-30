@@ -1,0 +1,43 @@
+{
+  "categories": {},
+  "events": 0,
+  "funnel": {
+    "already_posted": 0,
+    "by_severity": {},
+    "duration_s": 101.5,
+    "held": 0,
+    "held_by_stage": {
+      "no_scenario": 0,
+      "outside_diff": 0,
+      "pre_existing": 0,
+      "scanner_dismissed": 0,
+      "unreachable": 0
+    },
+    "killed": 0,
+    "killed_by_stage": {
+      "dismissed": 0,
+      "gated": 0,
+      "merged": 0,
+      "unanchored": 0,
+      "unruled": 0
+    },
+    "outcomes": {
+      "posted": 3
+    },
+    "posted": 0,
+    "raised": 0,
+    "refuted": 0,
+    "reviews": 3,
+    "tokens": {
+      "billed_input": 77420,
+      "cache_read": 34176,
+      "cache_write": 0,
+      "input": 77420,
+      "output": 1229
+    },
+    "tokens_per_posted_finding": null,
+    "window_days": 30
+  },
+  "generated_at": "2026-11-30T02:32:41+00:00",
+  "users": {}
+}
