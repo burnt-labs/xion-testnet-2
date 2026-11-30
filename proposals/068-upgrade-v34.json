@@ -5,14 +5,14 @@
       "authority": "xion10d07y265gmmuvt4z0w9aw880jnsr700jctf8qc",
       "plan": {
         "name": "v34",
-        "height": "20920830",
+        "height": "20927339",
         "info": "https://raw.githubusercontent.com/burnt-labs/xion-testnet-2/main/releases/v34.json",
         "upgraded_client_state": null
       }
     }
   ],
   "title": "Software Upgrade v34",
-  "summary": "Upgrade xion-testnet-2 to v34 at block height 20920830, expected around 2026-11-30 14:00 UTC. Validators receive the v34 binary directly from Burnt Labs.",
+  "summary": "Upgrade xion-testnet-2 to v34 at block height 20927339, expected around 2026-11-30 17:00 UTC. Validators receive the v34 binary directly from Burnt Labs.",
   "deposit": "5000000000uxion",
   "expedited": true
 }
