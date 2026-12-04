@@ -2,8 +2,8 @@
   "files": {
     "memory/INDEX.md": "3a404d95f77c1b6cb31ead963cf38f85e10ac206d98b1917376c387a1240b244",
     "memory/notes/direct-distribution-upgrade-metadata.md": "2395097956cc743ee490ea22cbc478721102afc18c972b1f90af7fed8750bc2b",
-    "stats.json": "13afd800c1c71c72760708e346cac14ea64b1a74c380b57914853219e267faf7"
+    "stats.json": "c27d4e789abbf849dfe2d200e98329b61227bcbf7290927096b7f3b61077efd4"
   },
-  "sealed": "d255cae4e0831a8ee95696ee518815ed80e3adc2",
+  "sealed": "0d1c7cf414e7121fb79d51ff99adae1cf0156b63",
   "version": 1
 }
