@@ -1,0 +1,18 @@
+{
+  "messages": [
+    {
+      "@type": "/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade",
+      "authority": "xion10d07y265gmmuvt4z0w9aw880jnsr700jctf8qc",
+      "plan": {
+        "name": "v35",
+        "height": "21571000",
+        "info": "https://raw.githubusercontent.com/burnt-labs/xion-testnet-2/main/releases/v35.json",
+        "upgraded_client_state": null
+      }
+    }
+  ],
+  "title": "Software Upgrade v35",
+  "summary": "Upgrade xion-testnet-2 to v35 (v35.0.0-rc1) at block height 21571000, expected around 2026-12-12 17:10 UTC (17:05-17:15 UTC at current block times). Binaries and checksums: releases/v35.json.",
+  "deposit": "5000000000uxion",
+  "expedited": true
+}
