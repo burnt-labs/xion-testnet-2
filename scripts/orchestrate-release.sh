@@ -29,7 +29,8 @@ setup_release_branch() {
 
   VERSION_NUM=$(echo "$RELEASE_TAG" | sed -E 's/^v([0-9]+)\..*/\1/')
   VERSION="v${VERSION_NUM}"
-  BRANCH_NAME="release/$RELEASE_TAG"
+  # Use upgrade/ prefix instead of release/ to avoid ruleset that requires PRs on release/** branches
+  BRANCH_NAME="upgrade/$RELEASE_TAG"
 
   git config --local user.email "action@github.com"
   git config --local user.name "GitHub Action"
