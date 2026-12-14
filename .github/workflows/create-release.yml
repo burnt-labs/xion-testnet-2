@@ -32,6 +32,11 @@ on:
         default: false
         type: boolean
 
+permissions:
+  contents: write
+  pull-requests: write
+  models: read
+
 jobs:
   create-release-pr:
     runs-on: ubicloud-standard-2
@@ -47,7 +52,6 @@ jobs:
       # Testnet: 48h non-expedited, 24h expedited
       UPGRADE_WINDOW_SECONDS: "${{ inputs.expedited == true && '86400' || '172800' }}"
       PLACEHOLDER_CHECKSUM: "--ADD-HERE-YOUR-VALUE--"
-      CLAUDE_API_KEY: "${{ secrets.BURNT_CLAUDE_API_KEY }}"
       GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
       RUN_NUMBER: "${{ github.run_number }}"
       COMMIT_SHA: "${{ github.sha }}"
