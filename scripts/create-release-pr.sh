@@ -53,10 +53,11 @@ cd "$(dirname "$0")/.."
 
 # Determine version from argument or calculate from latest release
 if [ -n "$RELEASE_TAG" ]; then
-    # Validate RELEASE_TAG format: vX.0.0 with an optional pre-release suffix
-    # (e.g., v22.0.0 or v33.0.0-rc2). Testnet upgrades ship release candidates.
-    if [[ ! "$RELEASE_TAG" =~ ^v([0-9]+)\.0\.0(-[0-9A-Za-z.-]+)?$ ]]; then
-        echo "Error: RELEASE_TAG must be in format vX.0.0 or vX.0.0-suffix (e.g., v22.0.0, v33.0.0-rc2)"
+    # Validate RELEASE_TAG format: vX.Y.Z with an optional pre-release suffix
+    # (e.g., v22.0.0, v33.0.0-rc2, v33.0.2-rc2). Testnet upgrades ship release
+    # candidates, including patch releases; files still use the major (v33).
+    if [[ ! "$RELEASE_TAG" =~ ^v([0-9]+)\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]]; then
+        echo "Error: RELEASE_TAG must be in format vX.Y.Z or vX.Y.Z-suffix (e.g., v22.0.0, v33.0.2-rc2)"
         echo "Provided: '$RELEASE_TAG'"
         exit 1
     fi
