@@ -55,11 +55,22 @@ jobs:
       GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
       RUN_NUMBER: "${{ github.run_number }}"
       COMMIT_SHA: "${{ github.sha }}"
-      GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
 
     steps:
+      - name: Create release automation token
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ secrets.RELEASE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Run release workflow
+        env:
+          # GitHub Actions may not open PRs in this org (ENG-2076): gh acts as the App.
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: ./scripts/orchestrate-release.sh
