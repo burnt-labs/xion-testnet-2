@@ -12,7 +12,7 @@
     }
   ],
   "title": "Software Upgrade v35",
-  "summary": "Upgrade xion-testnet-2 to v35 (v35.0.0-rc3) at block height 21783000, expected around 2026-12-16 16:00 UTC (10:00 CT). Binaries and checksums: releases/v35.json.",
+  "summary": "Upgrade xion-testnet-2 to v35 (v35.0.0-rc4) at block height 21783000, expected around 2026-12-16 16:00 UTC (10:00 CT). Binaries and checksums: releases/v35.json.",
   "deposit": "5000000000uxion",
   "expedited": true
 }
