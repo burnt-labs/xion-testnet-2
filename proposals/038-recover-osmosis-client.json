@@ -1,0 +1,14 @@
+{
+  "messages": [
+    {
+      "@type": "/ibc.core.client.v1.MsgRecoverClient",
+      "subject_client_id": "07-tendermint-2",
+      "substitute_client_id": "07-tendermint-17",
+      "signer": "xion10d07y265gmmuvt4z0w9aw880jnsr700jctf8qc"
+    }
+  ],
+  "title": "IBC lightclient update osmo-test-5: 07-tendermint-2 <- 07-tendermint-17",
+  "summary": "this proposal updates the expired client 07-tendermint-2 with the state of the substitute client 07-tendermint-17 for reference chain osmo-test-5",
+  "deposit": "10000000uxion",
+  "expedited": false
+}

@@ -1,0 +1,19 @@
+{
+  "messages": [
+    {
+      "@type": "/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade",
+      "authority": "xion10d07y265gmmuvt4z0w9aw880jnsr700jctf8qc",
+      "plan": {
+        "name": "v31",
+        "time": "0001-01-01T00:00:00Z",
+        "height": "18240012",
+        "info": "",
+        "upgraded_client_state": null
+      }
+    }
+  ],
+  "title": "v31 Upgrade",
+  "summary": "Upgrade xion-testnet-2 to v31 at block height 18240012, expected around 2026-09-15 22:22 UTC (based on the average block time of 3.95s as of 2026-09-14 21:22 UTC).",
+  "deposit": "500000000uxion",
+  "expedited": false
+}

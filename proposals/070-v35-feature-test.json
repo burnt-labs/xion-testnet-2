@@ -1,0 +1,41 @@
+{
+  "messages": [
+    {
+      "@type": "/xion.jwk.v1.MsgCreateAudienceClaim",
+      "admin": "xion10d07y265gmmuvt4z0w9aw880jnsr700jctf8qc",
+      "aud_hash": "Nxgr3LNsK3BivMKYk9ppyLOaybm/pWT5+rWPO47Wz6M="
+    },
+    {
+      "@type": "/xion.jwk.v1.MsgCreateAudience",
+      "admin": "xion10d07y265gmmuvt4z0w9aw880jnsr700jctf8qc",
+      "aud": "burnt-v35-mldsa-test",
+      "key": "{\"keys\":[{\"kty\":\"RSA\",\"alg\":\"RS256\",\"use\":\"sig\",\"kid\":\"rsa-1\",\"n\":\"ppmLxs2UugI43-76u_ugdv8_ob29zYurmzpESoBhYTA2xoAR5TIvgm-lJlZ0dP1Zbof-YU0gc0HSA0AFIGbshNQCdaeVBC5oqv1skJ4AUXHWCqfxYhUzSI1ydcDE5SYV-acTN11A_ldzh4K1-iJOtZnTeAaDgA6pAWsSYO8rm_B1KqYymA4L0rDnsUNUGBZxz07qFV6_zNZUt4iasbklM3K4n5mwmLXhbAU5zSLD4_VpJgsi-tiwIwcJM4AB5SD8DhNLQ_n5k2IcvkYEBVNS_X-3YWAln29RN0TcX48jvcXzWhEEUnJxCV8JX_lsXZt4BZzZI5D44BpyOeh_1ggXCw\",\"e\":\"AQAB\"},{\"kty\":\"AKP\",\"alg\":\"ML-DSA-65\",\"use\":\"sig\",\"kid\":\"mldsa-1\",\"pub\":\"LRKaTY39SmampwABzvKfWOTizREU1tGnG4yvGcRiOf-O1QVMHY_uZAuPm9l5kzHwpZuajSn3Ql-oDL7purn6L5UtLBywY1rYpvn_2i1WhMaHjXS2dChvJMahNoQSRlKmhq-l_bWilhG2BsGWQV1vhbchkHGY6igikXUTV-6Zi9XzoL1us_-5d3G3REIeZO9X6k0YaW46cYqLKHqtqDblAkl-iNeT2_3g0vO_ZQ4lyvpApBYAHMKmQ9n8QWG4J53JYvgg_1_jbRRoYVwIpdKAlA_fdw6uOPCB2QvLIFSEEdh9tBDUBJGFYEt2ouiFpWbC97Udbjq3lwMiszZriO9RpY1YjMTVcdlmdyLNSyAyiwvSoyI6-z4aIU6WLM1_iDXrqOokDHqZkAGfeCAcbyq2V72_ouO_bOkIVPw0WWTrLlbgGFhZWSKGLsu9Seu3oidPPdunX8sEZw9LnYcNjmEeLQ0-7Rql59_1-EGmy_yAxr73YOYzX2ZABvEBljffCK24fRaYmk1Arjiapfm6rYy_ERYvvX3yBKOxnTp6aTYQVkeeiaCzu4azX8Qqo7Z6DnM8xK8UN50fUDNQpIBh2Ugi6vkgzC7q_YI3EtzZATi9qZN1kmAsL8k3S5gRxe1MzGP5t4Q-kQlbonQ24erEzPXsDlD1ocf9LDveC3334un46-nQHqgGd7Pr0vmA12ygRWtfj26S9EGrDRgIhm9FAVBpQiFcC6zyZV0tSZa1tOxzOsqxtdyZZHoMRn-l29ixBHkXHs7gEi1ctOJxj8W1ZbnoAhTdTZurLZ8gJgr0GCjrIbDYAZeiuiMdKmfJUVFdPTqfHyoPeywAw2oH5I6w9TNttyjsTXPHWPgnSjQV-pYT_xa0bkdnWrj5hyaBDJLnC_MxO5EIkleg4OICUKrdhm9lrYHHoqLlgc-SfX0cEw67c9kwX6zXWfotE2r5gMLgD-prQQx-A3TFxXKcCpBEMRaEVtk8Ti517X4S24uCs6gKabNS9GCDDrjDrYYvaNjcKVlKG64JF1xypmWg7lLuUec_hJH0dokYp7WpYDCCBFDSbW2vJ1go0FtwVU2yhuQy3cDcUHA0paO3aTx0KrTQr67moEj4nxp1aGanF_uu6OgRx9-olvbZSEJ3pgTgO7Ze-yDb_MHkdljjOBtBOPkOZ48j7wSuajQTc-WoZC_4-nebtsnBjsRrBrHmN-wGSHt2n3BCh5z0fg-fjRJTB-ILz4k47vW_236znjvpOPKqBC1eNSyoU1soya5g48PW0JsNXxlsqOGkgA-9xuJVVwjBzFsvTS8vKtXFIsaNEXj3n5odMswONH6O7iQKa1eb7gqR5tQxdk965oo3YvvkUSDXmZRdIXZMOEZ-iIDnOKISp0SXQeSMSLVW-lwmZuPMUtv7k3m_eL-wrqI50umyYgwzOqAFcjPiGsBqXE5GH16j5Qihm4rR4znaynrN9apAbh_BEaNDOThKkzXdxV0tBYcSlrqKMg9JiM5IDpp0_3EvMGJjcbqDChgHsu5XZL5sdqQRVhDGZbi7w2kog1nyBLYlTtGuInO88EzfX_ywyoG9PifVuulbS-vakOdDsrlkZVLBwiClKLt46piTE7ZjRH7q_t6M-NK7c_U5uAOSorQ9P6RHbVnWXzqNdar4cTA-y-FfNwlMrz1CdlLgKCXGOfqt3yHlCDL7YLSAKkQLh52SSPvam-wAGHoGHdqImUpbX5I6gZwWVzCYKOdR2T-qFEGd6WVEfgQIMiGZekpQ5WoL6q8ecczfAMWsrNDtCHpqzjsQTnD3s91rWGja7oKFh4nCq9qCxf1Vgc0JfUKJZTLwC6PJbAdYeChATFmzPN9HytNBhUObSfjQKuw1Yz2I-bS5MRlN2N0DNaOaLAU3cuH1czBgpXYHD3Xe_w1G0uJYNSnr8gAgyi8zCx3w2MrRwbFFRMhYNMrDwNBQvJgzw1RiqDy1E3aUHbuCGngqidGBZbbVYhgm5AD0-Y-q8Xb0TurXope5WFFFcU8of2QH1P-44vxFSfnD3mS1bMusNtL1bwpM-EDpV-wAoEPdc4-TF9GT5GRj0-ncy6P1pU-8_7A4NCG9FPqpEbolh9CGcrDB8KyPVYFMpz5e8HiRNN63yn2foX6uuv78cobUMEUpDT5f6XWLUJAvUlMc3wuf1W-C-LNhPL4emcNptZb0P3RBBRCbap24BTDbUlndCbDnT5eephlv9XQRhdw0YfgUAxD4XJfFfLD6Mg2WibSD0G_bV2qkEwIQz9MfjJ458vGIEiXFt1YxNd8I21zxq20Wil5LeasHWcqST9Umewc7D4nujfvsIvrcQuhTkJ7P63FzZRPBDSLFO_uz_t996SyJUtW80R9BAAKFPy4o6_qLD4H0pk7QTcN_jeI7rDRbuRBH5FA_19-FjQ6zqnF679JVkP9CADIaOI69HsX3mm_K2_3m3kptR_TJ7Ld6dl6IUN-jiHeKRMeL5bBUBzUvDWiy4ecV04OjeOMb4ConwY0RCq7yOjuxbojIO-8patVihW4136SQWqWbfMSo83OwlvT5jGP4UOhHD0Iy2DVQvexh-6xqlsLBodjTB1yHsSlIxkYPXnzP-OVUV18\"}]}"
+    },
+    {
+      "@type": "/xion.jwk.v1.MsgUpdateAudience",
+      "admin": "xion10d07y265gmmuvt4z0w9aw880jnsr700jctf8qc",
+      "new_admin": "xion10fzugxhgzzpgchwlll7ygh2ks8p7e8whalp3sc",
+      "aud": "burnt-v35-mldsa-test",
+      "key": "{\"keys\":[{\"kty\":\"RSA\",\"alg\":\"RS256\",\"use\":\"sig\",\"kid\":\"rsa-1\",\"n\":\"ppmLxs2UugI43-76u_ugdv8_ob29zYurmzpESoBhYTA2xoAR5TIvgm-lJlZ0dP1Zbof-YU0gc0HSA0AFIGbshNQCdaeVBC5oqv1skJ4AUXHWCqfxYhUzSI1ydcDE5SYV-acTN11A_ldzh4K1-iJOtZnTeAaDgA6pAWsSYO8rm_B1KqYymA4L0rDnsUNUGBZxz07qFV6_zNZUt4iasbklM3K4n5mwmLXhbAU5zSLD4_VpJgsi-tiwIwcJM4AB5SD8DhNLQ_n5k2IcvkYEBVNS_X-3YWAln29RN0TcX48jvcXzWhEEUnJxCV8JX_lsXZt4BZzZI5D44BpyOeh_1ggXCw\",\"e\":\"AQAB\"},{\"kty\":\"AKP\",\"alg\":\"ML-DSA-65\",\"use\":\"sig\",\"kid\":\"mldsa-1\",\"pub\":\"LRKaTY39SmampwABzvKfWOTizREU1tGnG4yvGcRiOf-O1QVMHY_uZAuPm9l5kzHwpZuajSn3Ql-oDL7purn6L5UtLBywY1rYpvn_2i1WhMaHjXS2dChvJMahNoQSRlKmhq-l_bWilhG2BsGWQV1vhbchkHGY6igikXUTV-6Zi9XzoL1us_-5d3G3REIeZO9X6k0YaW46cYqLKHqtqDblAkl-iNeT2_3g0vO_ZQ4lyvpApBYAHMKmQ9n8QWG4J53JYvgg_1_jbRRoYVwIpdKAlA_fdw6uOPCB2QvLIFSEEdh9tBDUBJGFYEt2ouiFpWbC97Udbjq3lwMiszZriO9RpY1YjMTVcdlmdyLNSyAyiwvSoyI6-z4aIU6WLM1_iDXrqOokDHqZkAGfeCAcbyq2V72_ouO_bOkIVPw0WWTrLlbgGFhZWSKGLsu9Seu3oidPPdunX8sEZw9LnYcNjmEeLQ0-7Rql59_1-EGmy_yAxr73YOYzX2ZABvEBljffCK24fRaYmk1Arjiapfm6rYy_ERYvvX3yBKOxnTp6aTYQVkeeiaCzu4azX8Qqo7Z6DnM8xK8UN50fUDNQpIBh2Ugi6vkgzC7q_YI3EtzZATi9qZN1kmAsL8k3S5gRxe1MzGP5t4Q-kQlbonQ24erEzPXsDlD1ocf9LDveC3334un46-nQHqgGd7Pr0vmA12ygRWtfj26S9EGrDRgIhm9FAVBpQiFcC6zyZV0tSZa1tOxzOsqxtdyZZHoMRn-l29ixBHkXHs7gEi1ctOJxj8W1ZbnoAhTdTZurLZ8gJgr0GCjrIbDYAZeiuiMdKmfJUVFdPTqfHyoPeywAw2oH5I6w9TNttyjsTXPHWPgnSjQV-pYT_xa0bkdnWrj5hyaBDJLnC_MxO5EIkleg4OICUKrdhm9lrYHHoqLlgc-SfX0cEw67c9kwX6zXWfotE2r5gMLgD-prQQx-A3TFxXKcCpBEMRaEVtk8Ti517X4S24uCs6gKabNS9GCDDrjDrYYvaNjcKVlKG64JF1xypmWg7lLuUec_hJH0dokYp7WpYDCCBFDSbW2vJ1go0FtwVU2yhuQy3cDcUHA0paO3aTx0KrTQr67moEj4nxp1aGanF_uu6OgRx9-olvbZSEJ3pgTgO7Ze-yDb_MHkdljjOBtBOPkOZ48j7wSuajQTc-WoZC_4-nebtsnBjsRrBrHmN-wGSHt2n3BCh5z0fg-fjRJTB-ILz4k47vW_236znjvpOPKqBC1eNSyoU1soya5g48PW0JsNXxlsqOGkgA-9xuJVVwjBzFsvTS8vKtXFIsaNEXj3n5odMswONH6O7iQKa1eb7gqR5tQxdk965oo3YvvkUSDXmZRdIXZMOEZ-iIDnOKISp0SXQeSMSLVW-lwmZuPMUtv7k3m_eL-wrqI50umyYgwzOqAFcjPiGsBqXE5GH16j5Qihm4rR4znaynrN9apAbh_BEaNDOThKkzXdxV0tBYcSlrqKMg9JiM5IDpp0_3EvMGJjcbqDChgHsu5XZL5sdqQRVhDGZbi7w2kog1nyBLYlTtGuInO88EzfX_ywyoG9PifVuulbS-vakOdDsrlkZVLBwiClKLt46piTE7ZjRH7q_t6M-NK7c_U5uAOSorQ9P6RHbVnWXzqNdar4cTA-y-FfNwlMrz1CdlLgKCXGOfqt3yHlCDL7YLSAKkQLh52SSPvam-wAGHoGHdqImUpbX5I6gZwWVzCYKOdR2T-qFEGd6WVEfgQIMiGZekpQ5WoL6q8ecczfAMWsrNDtCHpqzjsQTnD3s91rWGja7oKFh4nCq9qCxf1Vgc0JfUKJZTLwC6PJbAdYeChATFmzPN9HytNBhUObSfjQKuw1Yz2I-bS5MRlN2N0DNaOaLAU3cuH1czBgpXYHD3Xe_w1G0uJYNSnr8gAgyi8zCx3w2MrRwbFFRMhYNMrDwNBQvJgzw1RiqDy1E3aUHbuCGngqidGBZbbVYhgm5AD0-Y-q8Xb0TurXope5WFFFcU8of2QH1P-44vxFSfnD3mS1bMusNtL1bwpM-EDpV-wAoEPdc4-TF9GT5GRj0-ncy6P1pU-8_7A4NCG9FPqpEbolh9CGcrDB8KyPVYFMpz5e8HiRNN63yn2foX6uuv78cobUMEUpDT5f6XWLUJAvUlMc3wuf1W-C-LNhPL4emcNptZb0P3RBBRCbap24BTDbUlndCbDnT5eephlv9XQRhdw0YfgUAxD4XJfFfLD6Mg2WibSD0G_bV2qkEwIQz9MfjJ458vGIEiXFt1YxNd8I21zxq20Wil5LeasHWcqST9Umewc7D4nujfvsIvrcQuhTkJ7P63FzZRPBDSLFO_uz_t996SyJUtW80R9BAAKFPy4o6_qLD4H0pk7QTcN_jeI7rDRbuRBH5FA_19-FjQ6zqnF679JVkP9CADIaOI69HsX3mm_K2_3m3kptR_TJ7Ld6dl6IUN-jiHeKRMeL5bBUBzUvDWiy4ecV04OjeOMb4ConwY0RCq7yOjuxbojIO-8patVihW4136SQWqWbfMSo83OwlvT5jGP4UOhHD0Iy2DVQvexh-6xqlsLBodjTB1yHsSlIxkYPXnzP-OVUV18\"}]}",
+      "new_aud": ""
+    },
+    {
+      "@type": "/xion.dkim.v1.MsgAddDkimPubKeys",
+      "authority": "xion10d07y265gmmuvt4z0w9aw880jnsr700jctf8qc",
+      "dkim_pubkeys": [
+        {
+          "domain": "v35-test.burnt.com",
+          "pub_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvcSl2xYzMDK8YrONXd0w+L6mZsx7q1cBFedIIKlh0Yhjx2MeN5iSyoDvZIJVuH2UUX+yTEsnBWXyIXpG2Wkxf9Au0r3m1RFXAtMTa/HzVSIU50cfBDKu1pdzvdt+HMxvOx8hEW5T241wWpxbTPJL55re4v7Y6IMwhVP5z+bS59A3TCodfGvFdf2Le/QQE7Ellkfy16EYgfqdHYvZctVKJSSECvDUhAxgIGBfuHKDfm+W9UOX3+u1Bl1PBdDCQzXJj3zd886leWQu371v1kd2sfKdT3hompE60rkzRVZvzKEClMFOpRJtLA18F+OmMTfueNr4TJMGMj4Vt+8CE48NVwIDAQAB",
+          "poseidon_hash": null,
+          "selector": "v35test",
+          "version": "VERSION_DKIM1_UNSPECIFIED",
+          "key_type": "KEY_TYPE_RSA_UNSPECIFIED"
+        }
+      ]
+    }
+  ],
+  "title": "Testnet: v35 feature test (ML-DSA-65 login audience, 2048-bit DKIM key)",
+  "summary": "Testnet only. Exercises v35 features on xion-testnet-2: registers the test login audience burnt-v35-mldsa-test with an RSA + ML-DSA-65 key set through the module authority and hands it to a Burnt test account (xion10fzu...p3sc) to test key rotation, and adds a 2048-bit DKIM key for the test domain v35-test.burnt.com. No effect on existing apps.",
+  "deposit": "1000000000uxion",
+  "expedited": false
+}

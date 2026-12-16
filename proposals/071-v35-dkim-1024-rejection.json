@@ -1,0 +1,22 @@
+{
+  "messages": [
+    {
+      "@type": "/xion.dkim.v1.MsgAddDkimPubKeys",
+      "authority": "xion10d07y265gmmuvt4z0w9aw880jnsr700jctf8qc",
+      "dkim_pubkeys": [
+        {
+          "domain": "v35-test.burnt.com",
+          "pub_key": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDiuCQWHsVG30B0QaBYuOyri9+CleLluHZXZj7iIsd55iNxIqw7zk23aqX+sREWv61OOLOnANmtxUnMyqqxoiVS9tX5r5lQ+/1Qlcqhj9fCISSq/sLNJEpuYfqJGor278Gw8ncYLZUh/beH59VXKB2UoFTJ2ntShcvCloZ/aj/r1QIDAQAB",
+          "poseidon_hash": null,
+          "selector": "v35test",
+          "version": "VERSION_DKIM1_UNSPECIFIED",
+          "key_type": "KEY_TYPE_RSA_UNSPECIFIED"
+        }
+      ]
+    }
+  ],
+  "title": "Testnet: v35 check that a 1024-bit DKIM key is rejected (expected to FAIL on execution)",
+  "summary": "Testnet only. Negative test for v35: tries to add a 1024-bit DKIM key for the test domain v35-test.burnt.com. v35 requires 2048-bit keys, so if this passes the vote its execution should fail and nothing is added. Vote YES so it executes.",
+  "deposit": "1000000000uxion",
+  "expedited": false
+}
