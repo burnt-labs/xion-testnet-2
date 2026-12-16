@@ -1,0 +1,22 @@
+{
+  "messages": [
+    {
+      "@type": "/xion.dkim.v1.MsgAddDkimPubKeys",
+      "authority": "xion10d07y265gmmuvt4z0w9aw880jnsr700jctf8qc",
+      "dkim_pubkeys": [
+        {
+          "domain": "burnt.com",
+          "pub_key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA3SLgYrrccvAecN+YXmPyi4t3Eolr5RGTnyBk+ZGh21l63bblbz7Lm8fvSbbZb5UQDWWSm0Cq4wywrAl+GSvD/yZIrzBZRqo8zgarqSTNE2Ff4YMlhgkwkB7PLZSRZSKamJ+VhlkkJB8U8D9Bq5+GGTiQ+6IS/8S4p59zuR7PpACYQ6RH0NCv8l4I1EyNXN+Jj34a1586fp3KI2KT5nx6NFTeMEaDFwvktIQWoW2BjPfQ6CCdkEtDPxxrVyC5RQIYndNBrZW26453TzdGirnhb41S0cd/eQXHBUA7ncXD32Q8wXnGLwQPXFp+xlkEed8jFfipZRatKzrIan5lV3EnjwIDAQAB",
+          "poseidon_hash": "JNKkxLT0UE6yp/nIJNWzYf8qD2cmxk5x8r8JE3HzjCU=",
+          "selector": "google2026",
+          "version": "VERSION_DKIM1_UNSPECIFIED",
+          "key_type": "KEY_TYPE_RSA_UNSPECIFIED"
+        }
+      ]
+    }
+  ],
+  "title": "Register the 2048-bit Google DKIM key for burnt.com",
+  "summary": "Register the google2026 selector for burnt.com on xion-testnet-2 so ZK email authentication works with the new Google Workspace signing key. This proposal adds one record and leaves the v35 minimum key size unchanged.",
+  "deposit": "5000000000uxion",
+  "expedited": true
+}
