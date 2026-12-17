@@ -3,4 +3,4 @@
 _Generated; do not edit by hand. Read full notes with memory_read._
 
 ## convention
-- **Direct-distribution upgrades may have empty release metadata** (`direct-distribution-upgrade-metadata`) ["{proposals,releases}/**"] — An upgrade's canonical release JSON can intentionally be `{}
+- **Submitted governance JSON preserves historical payloads** (`submitted-governance-records`) ["proposals/*.json"] — Submitted proposal JSON is an immutable historical record, i
