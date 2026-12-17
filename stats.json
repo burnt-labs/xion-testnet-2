@@ -4,7 +4,7 @@
   "funnel": {
     "already_posted": 0,
     "by_severity": {},
-    "duration_s": 210.3,
+    "duration_s": 569.9,
     "held": 0,
     "held_by_stage": {
       "no_scenario": 0,
@@ -20,24 +20,24 @@
       "unruled": 0
     },
     "outcomes": {
-      "posted": 6
+      "posted": 11
     },
     "outside_diff": 0,
     "posted": 0,
     "pre_existing": 0,
     "raised": 0,
     "refuted": 0,
-    "reviews": 6,
+    "reviews": 11,
     "tokens": {
-      "billed_input": 197059,
-      "cache_read": 64384,
+      "billed_input": 2315984,
+      "cache_read": 371721,
       "cache_write": 0,
-      "input": 197059,
-      "output": 2766
+      "input": 2315984,
+      "output": 8680
     },
     "tokens_per_posted_finding": null,
     "window_days": 30
   },
-  "generated_at": "2026-12-16T02:36:42+00:00",
+  "generated_at": "2026-12-17T02:43:18+00:00",
   "users": {}
 }
