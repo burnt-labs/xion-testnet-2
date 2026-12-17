@@ -130,3 +130,11 @@ None — this repo does not trigger other repos.
 |--------|---------|
 | `BURNT_CLAUDE_API_KEY` | Claude Code orchestration |
 | `GITHUB_TOKEN` | PR creation |
+
+## Learned rules
+
+<!-- tribunal:learned-rules:start -->
+- When backfilling a historical on-chain submission, use its on-chain proposal number rather than the next unused number; if an existing file with that number differs from the submitted payload, add a separate `-submitted.json` archive (for example, `010-aa-code-ids-submitted.json`).
+
+- Tribunal's data for this repository (review guidance, memory notes and feedback records) is kept at https://github.com/burnt-labs/xion-testnet-2/tree/tribunal/data; what is kept and who can read it: https://github.com/burnt-labs/tribunal/blob/main/docs/data-policy.md. It is private: ask a Tribunal maintainer for read access.
+<!-- tribunal:learned-rules:end -->
