@@ -4,6 +4,9 @@
 # Usage: ./scripts/create-release-pr.sh <height> [deposit] [expedited] [release_tag]
 # Example: ./scripts/create-release-pr.sh 7500000 1000000000uxion false v22.0.0
 # Note: If no release_tag is provided, version is automatically determined from the latest release
+# A new proposal is numbered after the chain's latest proposal id read from
+# $XION_API_URL (e.g. https://api.xion-testnet-2.burnt.com); without it, or if
+# the read fails, only the proposals/ files count and a warning is printed.
 
 set -e
 
@@ -50,6 +53,8 @@ echo "  RELEASE_TAG: '$RELEASE_TAG'"
 
 # Ensure we're in the right directory
 cd "$(dirname "$0")/.."
+# shellcheck source=lib/proposal-number.sh
+source scripts/lib/proposal-number.sh
 
 # Determine version from argument or calculate from latest release
 if [ -n "$RELEASE_TAG" ]; then
@@ -126,19 +131,9 @@ done
 if [ -z "$EXISTING_PROPOSAL" ]; then
     echo "No existing proposal found for version $VERSION. Creating new proposal..."
     
-    # Find the next proposal number by checking existing files
-    LATEST_PROPOSAL=$(ls proposals/ | grep -E '^[0-9]{3}-upgrade-v[0-9]+\.json$' | sort -V | tail -1)
-    if [ -z "$LATEST_PROPOSAL" ]; then
-        NEXT_NUM="001"
-    else
-        CURRENT_NUM=$(echo $LATEST_PROPOSAL | cut -d'-' -f1)
-        NEXT_NUM=$(printf "%03d" $((10#$CURRENT_NUM + 1)))
-    fi
-
-    # Skip if number is already taken (handle gaps in numbering)
-    while [ -f "proposals/${NEXT_NUM}-upgrade-${VERSION}.json" ]; do
-        NEXT_NUM=$(printf "%03d" $((10#$NEXT_NUM + 1)))
-    done
+    # Next number after every proposal file (upgrade or not) and the chain's
+    # latest proposal id; see scripts/lib/proposal-number.sh.
+    NEXT_NUM=$(next_proposal_number proposals "${XION_API_URL:-}")
 
     PROPOSAL_FILE="proposals/${NEXT_NUM}-upgrade-${VERSION}.json"
     echo "Will create new proposal: $PROPOSAL_FILE"
