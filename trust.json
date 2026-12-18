@@ -2,8 +2,8 @@
   "files": {
     "memory/INDEX.md": "02c3f7b14873e11a1d780f7ed5311ea3d68a0e4c262760b48be46c1ca17a129e",
     "memory/notes/submitted-governance-records.md": "2b123f057c3c4195adef5f400fed1dd018cf59be869a640d8d4e3f8cbe7eb348",
-    "stats.json": "dbc74e96da11c70f3364445dba1e4c97c58f283cb0330350506bdcfa9e4353ff"
+    "stats.json": "b2c1d82c208ad3cbc7249a29551fd147883ca2e15390fd52b3b5177af134cb8e"
   },
-  "sealed": "692cd9b0b7edc6afc663c2198556e9c9faf9d7e0",
+  "sealed": "d9d6c8c7483c2af2d6349c5062075c99fb6c948f",
   "version": 1
 }
