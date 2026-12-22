@@ -4,6 +4,7 @@ set -euo pipefail
 
 # Create a temporary directory
 temp_dir=$(mktemp -d)
+trap 'rm -rf "$temp_dir"' EXIT
 cd "$temp_dir"
 
 # Function to download and verify
@@ -27,21 +28,24 @@ verify_checksum() {
     echo "❌ Checksum verification failed for $filename"
     echo "Expected: $expected_checksum"
     echo "Got:      $actual_checksum"
+    echo
+    return 1
   fi
   echo
 }
 
 # Process each binary from JSON file
-# Read the JSON file and process each platform
-jq -r '.binaries | to_entries[] | "\(.key) \(.value)"' | while read -r platform url; do
+# Read the JSON file and process each platform. Every platform is checked before
+# the script fails, so one run reports all the mismatches.
+jq -r '.binaries | to_entries[] | "\(.key) \(.value)"' | {
+  failed=0
+  while read -r platform url; do
     checksum=$(echo "$url" | cut -d':' -f3)
     url=${url%:*}  # Remove checksum part from URL
     if [ -n "$url" ] && [ -n "$checksum" ]; then
       echo "Processing $platform..."
-      verify_checksum "$url" "$checksum" 
+      verify_checksum "$url" "$checksum" || failed=1
     fi
   done
-
-# Cleanup
-cd - > /dev/null
-rm -rf "$temp_dir"
+  exit "$failed"
+}
