@@ -194,9 +194,13 @@ FIXTURE_CHAIN=id:80 expect_create "existing upgrade file for the version is reus
 FIXTURE_CHAIN=id:80 expect_paths "existing upgrade file for the version is reused" v35 proposals/069-upgrade-v35.json -- "${TESTNET_TAIL[@]}"
 FIXTURE_CHAIN=id:0 expect_create "first proposal" v36.0.0 proposals/001-upgrade-v36.json -- README.json
 
-# The repository's own proposals/ with testnet's latest id (74) stubbed.
-FIXTURE_CHAIN=id:74 expect_create "this repository's proposals (testnet at 74)" v36.0.0-rc1 proposals/075-upgrade-v36.json --
-FIXTURE_CHAIN=id:74 expect_paths "this repository's proposals (testnet at 74)" v36 proposals/075-upgrade-v36.json --
+# The repository's own proposals/, with the chain at the highest file. The
+# expected number is read from the file names here, so adding a proposal does not
+# fail this test, and v999 never matches an existing upgrade file.
+REPO_MAX=$(find "$REPO_ROOT/proposals" -name '*.json' -exec basename {} \; | sed -nE 's/^0*([0-9]+)[-_].*/\1/p' | sort -n | tail -n 1)
+REPO_NEXT=$(printf 'proposals/%03d-upgrade-v999.json' "$((REPO_MAX + 1))")
+FIXTURE_CHAIN="id:$REPO_MAX" expect_create "this repository's proposals" v999.0.0 "$REPO_NEXT" --
+FIXTURE_CHAIN="id:$REPO_MAX" expect_paths "this repository's proposals" v999 "$REPO_NEXT" --
 
 echo ""
 echo "# $PASSED passed, $FAILED failed"
