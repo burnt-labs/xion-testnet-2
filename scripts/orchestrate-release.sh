@@ -20,6 +20,9 @@ GITHUB_TOKEN="${GITHUB_TOKEN:-}"
 RUN_NUMBER="${RUN_NUMBER:-0}"
 COMMIT_SHA="${COMMIT_SHA:-}"
 
+# shellcheck source=lib/proposal-number.sh
+source "$(dirname "${BASH_SOURCE[0]}")/lib/proposal-number.sh"
+
 # ============================================================================
 # FUNCTIONS
 # ============================================================================
@@ -252,13 +255,7 @@ determine_file_paths() {
   ACTUAL_PROPOSAL_FILE=$(find proposals/ -name "*-upgrade-${VERSION}.json" 2>/dev/null | head -1)
 
   if [ -z "$ACTUAL_PROPOSAL_FILE" ]; then
-    LATEST_PROPOSAL=$(ls proposals/ 2>/dev/null | grep -E '^[0-9]{3}-upgrade-v[0-9]+\.json$' | sort -V | tail -1)
-    if [ -z "$LATEST_PROPOSAL" ]; then
-      NEXT_NUM="001"
-    else
-      CURRENT_NUM=$(echo $LATEST_PROPOSAL | cut -d'-' -f1)
-      NEXT_NUM=$(printf "%03d" $((10#$CURRENT_NUM + 1)))
-    fi
+    NEXT_NUM=$(next_proposal_number proposals "$XION_API_URL")
     ACTUAL_PROPOSAL_FILE="proposals/${NEXT_NUM}-upgrade-${VERSION}.json"
   fi
 
@@ -405,5 +402,7 @@ main() {
   echo "Branch: $BRANCH_NAME → $TARGET_BRANCH"
 }
 
-# Run main function
-main
+# Run main function only when executed, so tests can source the functions.
+if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
+  main
+fi
