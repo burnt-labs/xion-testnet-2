@@ -1,0 +1,35 @@
+# Offline regression tests for the release orchestration scripts.
+#
+# Bespoke on purpose: the central burnt-labs/github-workflows quality policies
+# cover Node and Rust toolchains, not a shell-only release toolchain like this
+# one. The job needs no secrets, never dispatches Create Release PR, and makes
+# no network calls (the tests stub curl).
+name: Release Scripts Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  release-scripts-tests:
+    runs-on: ubicloud-standard-4
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check script syntax
+        run: |
+          bash -n scripts/create-release-pr.sh
+          bash -n scripts/generate-pr-body.sh
+          bash -n scripts/orchestrate-release.sh
+          bash -n scripts/lib/proposal-number.sh
+          bash -n scripts/tests/proposal-number-test.sh
+
+      - name: Run proposal number tests
+        run: bash scripts/tests/proposal-number-test.sh
