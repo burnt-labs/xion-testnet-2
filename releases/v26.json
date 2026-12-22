@@ -1,8 +1,8 @@
 {
   "binaries": {
-    "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v26.1.0-rc3/xiond_26.1.0-rc3_darwin_amd64.tar.gz?checksum=sha256:PLACEHOLDER",
-    "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v26.1.0-rc3/xiond_26.1.0-rc3_darwin_arm64.tar.gz?checksum=sha256:PLACEHOLDER",
-    "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v26.1.0-rc3/xiond_26.1.0-rc3_linux_amd64.tar.gz?checksum=sha256:PLACEHOLDER",
-    "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v26.1.0-rc3/xiond_26.1.0-rc3_linux_arm64.tar.gz?checksum=sha256:PLACEHOLDER"
+    "darwin/amd64": "https://github.com/burnt-labs/xion/releases/download/v26.1.0-rc3/xiond_26.1.0-rc3_darwin_amd64.tar.gz?checksum=sha256:e7071872b339de1fefc2d156a8ec0a1f663e6ee2cc42c8b370a13b3144fc7b63",
+    "darwin/arm64": "https://github.com/burnt-labs/xion/releases/download/v26.1.0-rc3/xiond_26.1.0-rc3_darwin_arm64.tar.gz?checksum=sha256:0cb6de9332b291b955b8236473eef8986b90c277ac9c48dc6365c63573673f16",
+    "linux/amd64": "https://github.com/burnt-labs/xion/releases/download/v26.1.0-rc3/xiond_26.1.0-rc3_linux_amd64.tar.gz?checksum=sha256:35b2025efb5a2dbd525987f575e1bac450c330392830d4c2c46efeddf18903a4",
+    "linux/arm64": "https://github.com/burnt-labs/xion/releases/download/v26.1.0-rc3/xiond_26.1.0-rc3_linux_arm64.tar.gz?checksum=sha256:03d6b5d1e28571ff8c248550dcb3b1d378313d001a2f7e1d2782dbbc1c0c588b"
   }
 }
