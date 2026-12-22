@@ -73,7 +73,7 @@ gh release view vX.Y.Z --repo burnt-labs/xion --json assets
 
 ## Verona Rebrand Context
 
-The v30 Verona rebrand change is alias-only on denom metadata. It must preserve:
+The v30 Verona rebrand change is alias-only on denom metadata. It preserved:
 
 - Base denomination `uxion`
 - Display denomination `XION`
@@ -86,11 +86,16 @@ The v30 Verona rebrand change is alias-only on denom metadata. It must preserve:
 - REST paths
 - Balances, staking denom, mint denom, and gas denom
 
-Expected alias additions:
+Alias additions in v30:
 
 - `uxion`: `uverona`, `microverona`
 - `mxion`: `mverona`, `milliverona`
 - `XION`: `verona`, `VERONA`
+
+v37 then renames the token in the same metadata record: name `Verona`, symbol and
+display `VERONA`, and a `VERONA` unit (exponent 6) with the aliases `XION`, `xion`
+and `verona`. Everything else in the first list stays as it is. In scripts, find the
+record by its base denom `uxion`, never by its name or symbol.
 
 ## Repository Structure
 
