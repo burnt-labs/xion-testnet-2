@@ -139,8 +139,12 @@ None — this repo does not trigger other repos.
 ## Learned rules
 
 <!-- tribunal:learned-rules:start -->
+
 - When backfilling a historical on-chain submission, use its on-chain proposal number rather than the next unused number; if an existing file with that number differs from the submitted payload, add a separate `-submitted.json` archive (for example, `010-aa-code-ids-submitted.json`).
 - For a binary-only update to an already activated upgrade, update the existing major-version release metadata and notes rather than scheduling a new governance upgrade; document binary compatibility and reuse the existing `upgrades/v<MAJOR>/bin/xiond` Cosmovisor path.
+- For new proposal numbering in release scripts, use `next_proposal_number` from `scripts/lib/proposal-number.sh` to take one past the larger of all proposal filename prefixes (including non-upgrade and legacy underscore filenames) and the latest chain proposal ID; preserve the warning and file-only fallback when `XION_API_URL` is unset or the chain query fails.
+- Before handing off release-script changes, run the `bash -n` checks listed in `.github/workflows/release-scripts-tests.yml` and `bash scripts/tests/proposal-number-test.sh`.
 
 - Tribunal's data for this repository (review guidance, memory notes and feedback records) is kept at https://github.com/burnt-labs/xion-testnet-2/tree/tribunal/data; what is kept and who can read it: https://github.com/burnt-labs/tribunal/blob/main/docs/data-policy.md. It is private: ask a Tribunal maintainer for read access.
+
 <!-- tribunal:learned-rules:end -->
