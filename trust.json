@@ -1,9 +1,11 @@
 {
   "files": {
-    "memory/INDEX.md": "2754cb59c1e9e01de7bcbfd3ff7362efc894f2c2261a35e9a77d230d51ead134",
+    "memory/INDEX.md": "1cfc5fb75fcb80d4a471df674bdac914debaa801838d4976e7963eef1a36643b",
+    "memory/notes/native-token-metadata-identity.md": "3a603f23a9d5c3d1e63ff35e72c937d63030b8248215a7d4f9f8a36cd604339d",
+    "memory/notes/release-proposal-numbering.md": "d6f2f57511c80e65c2cb9d7e85dd32c500b3f5c6c2ecba923a98e0f61d2185e0",
     "memory/notes/submitted-governance-records.md": "f1c1620dab54e686c87cea03f2b003874737e8a10e5df78d15ca3bb05064dcd9",
     "stats.json": "180105d1b5711f10f4a85b3d4899817ac751faac480f9453cc63c193e8ca08c8"
   },
-  "sealed": "c0fe27720c175e8e9f2f55d60be12d9f0a334d0a",
+  "sealed": "17017f446c8c501e64a1e4edc13542a87124cd77",
   "version": 1
 }
